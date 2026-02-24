@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Camping in Tunisia</string>
+    <string name="welcome_page_text">Places to visit in Tunisia</string>
+    <string name="welcome_page_next_btn">Next</string>
+    <string name="Gallery_activity_skip_btn">Skip</string>
+    <string name="Gallery_activity_exit_btn">Exit</string>
+</resources>
